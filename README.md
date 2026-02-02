@@ -217,6 +217,12 @@ For any questions or feedback, please open an issue or reach out to us at [tiany
 - Built on the OpenAI API specification for broad compatibility
 - Thanks to the open-source community for foundational tools and models
 
-## ⭐ Star History
+## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=QuantaAlpha/chain-of-mindset&type=Date)](https://star-history.com/#QuantaAlpha/chain-of-mindset&Date)
+<a href="https://star-history.com/#QuantaAlpha/chain-of-mindset&Date">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=QuantaAlpha/chain-of-mindset&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=QuantaAlpha/chain-of-mindset&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=QuantaAlpha/chain-of-mindset&type=Date" />
+ </picture>
+</a>
