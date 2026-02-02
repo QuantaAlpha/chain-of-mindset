@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+workspace/*
+!workspace/.gitkeep
+configs/*.json
+!configs/*.example.json
+!configs/README.md
+
+# Logs and traces
+*.log
+reasoning_trace.json
+reasoning_trace_rl.jsonl
+
+# Generated files
+generated_images/
+*.png
+*.jpg
+*.jpeg
+!assets/*
+
+# Environment
+.env
+.env.local
