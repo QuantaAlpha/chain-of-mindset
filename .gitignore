@@ -23,9 +23,6 @@ Thumbs.db
 # Project specific
 workspace/*
 !workspace/.gitkeep
-configs/*.json
-!configs/*.example.json
-!configs/README.md
 
 # Logs and traces
 *.log

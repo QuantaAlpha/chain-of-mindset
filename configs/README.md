@@ -1,27 +1,32 @@
 # Configuration Guide
 
-This directory contains example configuration files. Copy them and remove the `.example` suffix to use.
+This directory contains configuration files for Chain-of-Mindset.
 
 ## Quick Start
 
-```bash
-# Copy example configs
-cp meta_llm_config.example.json meta_llm_config.json
-cp gate_config.example.json gate_config.json
-cp mindset_llm_config.example.json mindset_llm_config.json
-cp image_config.example.json image_config.json  # Optional, for image generation
-```
+Edit the config files directly and replace `YOUR_API_KEY` with your actual API key:
 
-Then edit each file and replace `YOUR_API_KEY_HERE` with your actual API key.
+```bash
+# For API mode (OpenAI, Azure, OpenRouter, etc.)
+meta_llm_config_api.json
+mindset_llm_config_api.json
+gate_config_api.json
+api_config_image.json  # Optional, for Spatial mindset
+
+# For Local mode (vLLM, Ollama, etc.)
+meta_llm_config_local.json
+mindset_llm_config_local.json
+gate_config_local.json
+```
 
 ## Configuration Files
 
 | File | Purpose | Required |
 |------|---------|----------|
-| `meta_llm_config.json` | Meta-reasoning orchestrator (main loop) | ✅ Yes |
-| `gate_config.json` | Context gate (information filtering) | ✅ Yes |
-| `mindset_llm_config.json` | Mindset experts (Algorithmic, Divergent, etc.) | ✅ Yes |
-| `image_config.json` | Image generation (for Spatial mindset) | ❌ Optional |
+| `meta_llm_config_*.json` | Meta-reasoning orchestrator (main loop) | ✅ Yes |
+| `gate_config_*.json` | Context gate (information filtering) | ✅ Yes |
+| `mindset_llm_config_*.json` | Mindset experts (Algorithmic, Divergent, etc.) | ✅ Yes |
+| `api_config_image.json` | Image generation (for Spatial mindset) | ❌ Optional |
 
 ## Supported Providers
 

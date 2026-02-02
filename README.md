@@ -41,8 +41,8 @@ Unlike previous methods that are limited to a single mindset or select a strateg
 
 ## 🧠 The Four Cognitive Mindsets
 
-| Mindset | Trigger | Cognitive Shift | When to Use |
-|---------|---------|-----------------|-------------|
+| Mindset&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Trigger | Cognitive Shift | When to Use |
+|:----------------------|---------|-----------------|-------------|
 | **💻 Algorithmic** | `<call_algorithmic>` | Estimation → Precise Verification | Hypothesis needs objective verification through code execution |
 | **🖼️ Spatial** | `<call_spatial>` | Verbal → Visual-Spatial Representation | Problem has geometric structure or benefits from visualization |
 | **🌳 Divergent** | `<call_divergent>` | Convergent → Parallel Exploration | Uncertain which approach is correct; need to explore multiple paths |
@@ -54,7 +54,7 @@ Unlike previous methods that are limited to a single mindset or select a strateg
 
 ```bash
 # Clone the repository
-git clone https://github.com/LumosJiang/chain-of-mindset.git
+git clone https://github.com/QuantaAlpha/chain-of-mindset.git
 cd chain-of-mindset
 
 # Create conda environment
@@ -129,7 +129,11 @@ python main_without_spatial.py --mode local --query "Your question here"
 | `--gate_conf` | Path to gate config | `configs/gate_config_*.json` |
 | `--img_conf` | Path to image generation config | `configs/api_config_image.json` |
 
-## 📁 Project Structure
+## � Output
+
+All reasoning traces and generated images are saved to the `workspace/` directory, organized by session.
+
+## �📁 Project Structure
 
 ```
 chain-of-mindset/
@@ -173,9 +177,6 @@ The Algorithmic mindset executes Python code through a **Generate → Execute �
 ```bash
 # Docker mode (recommended) - ensure Docker is running
 docker --version
-
-# Local mode - install dependencies manually if needed
-pip install numpy scipy matplotlib sympy
 ```
 
 ## 🔬 Design Principles
@@ -188,18 +189,18 @@ pip install numpy scipy matplotlib sympy
 | **Bidirectional Context Gate** | Filters and manages working memory between mindset calls, ensuring information density and preventing context pollution. |
 
 
-## 📄 Citation
+<!-- ## 📄 Citation
 
 If you find this work useful, please cite our paper:
 
 ```bibtex
 @article{chain-of-mindset,
   title = {Chain of Mindset: Reasoning with Adaptive Cognitive Modes},
-  author = {Anonymous},
+  author = {},
   journal = {arXiv preprint arXiv:xxxx.xxxxx},
   year = {2026}
 }
-```
+``` -->
 
 ## 📄 License
 
@@ -215,3 +216,7 @@ For any questions or feedback, please open an issue or reach out to us at [tiany
 - The Algorithmic mindset implementation is based on [Chain of Code](https://arxiv.org/abs/2312.04474) (Li et al., 2023)
 - Built on the OpenAI API specification for broad compatibility
 - Thanks to the open-source community for foundational tools and models
+
+## ⭐ Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=QuantaAlpha/chain-of-mindset&type=Date)](https://star-history.com/#QuantaAlpha/chain-of-mindset&Date)
