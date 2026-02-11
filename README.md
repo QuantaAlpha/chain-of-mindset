@@ -2,7 +2,7 @@
 
 <div align="center"> 
 
-[![Paper](https://img.shields.io/badge/Paper-arXiv-b5212f.svg?logo=arxiv)](https://arxiv.org/abs/xxxx.xxxxx) 
+[![Paper](https://img.shields.io/badge/Paper-arXiv-b5212f.svg?logo=arxiv)](https://arxiv.org/abs/2602.10063) 
 [![License](https://img.shields.io/badge/LICENSE-MIT-green.svg)](https://opensource.org/licenses/MIT) 
 [![Python 3.9+](https://img.shields.io/badge/Python-3.9+-blue.svg)](https://www.python.org/downloads/release/python-390/) 
 
@@ -12,7 +12,7 @@
 
 ## 📣 Latest News
 
-- **02/xx/2026**: 🎉 The code for Chain-of-Mindset has been released! You can now apply CoM to enhance your LLM reasoning.
+- **02/11/2026**: 🎉 The code for Chain-of-Mindset has been released! You can now apply CoM to enhance your LLM reasoning.
 
 ## 💡 Overview
 
@@ -179,28 +179,19 @@ The Algorithmic mindset executes Python code through a **Generate → Execute �
 docker --version
 ```
 
-## 🔬 Design Principles
 
-| Principle | Description |
-|-----------|-------------|
-| **Meta-Cognition Externalization** | We give models **cognitive modes**, not tools. Each mode represents a fundamentally different way of processing information. |
-| **Cognitive Shift ≠ Tool Call** | Invoking "Algorithmic Mode" isn't "using a calculator"—it's shifting into **verification-oriented thinking**. |
-| **Agent Retains Decision Authority** | Mindsets **execute**, the Agent **decides**. Mindsets never choose paths—they provide options for the Agent to evaluate. |
-| **Bidirectional Context Gate** | Filters and manages working memory between mindset calls, ensuring information density and preventing context pollution. |
-
-
-<!-- ## 📄 Citation
+## 📄 Citation
 
 If you find this work useful, please cite our paper:
 
 ```bibtex
-@article{chain-of-mindset,
+@article{jiang2026chain,
   title = {Chain of Mindset: Reasoning with Adaptive Cognitive Modes},
-  author = {},
-  journal = {arXiv preprint arXiv:xxxx.xxxxx},
+  author = {Tianyi Jiang, Arctanx An, Hengyi Feng, Naixin Zhai, Haodong Li, Xiaomin Yu, Jiahui Liu, Hanwen Du, Shuo Zhang, Zhi Yang, Jie Huang, Yuhua Li, Yongxin Ni, Huacan Wang, Ronghao Chen},
+  journal = {arXiv preprint arXiv:2602.10063},
   year = {2026}
 }
-``` -->
+```
 
 ## 📄 License
 
